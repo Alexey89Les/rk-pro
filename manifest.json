@@ -1,0 +1,41 @@
+{
+  "name": "РК Калькулятор 2.0",
+  "short_name": "РК Calc 2",
+  "description": "Профессиональный калькулятор рентгеновской экспозиции через дозу (мР). ГОСТ 7512, 31385, 32569, 23055. Пять вкладок: расчёт, раскладка, дозиметр ИД-02, калибровка, справочник.",
+  "lang": "ru-RU",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#0a0e14",
+  "background_color": "#0a0e14",
+  "categories": ["productivity", "utilities", "engineering"],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj48cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgZmlsbD0iIzBhMGUxNCIvPjxjaXJjbGUgY3g9IjI1NiIgY3k9IjI1NiIgcj0iMTYwIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmMxMDciIHN0cm9rZS13aWR0aD0iMjAiLz48Y2lyY2xlIGN4PSIyNTYiIGN5PSIyNTYiIHI9IjUwIiBmaWxsPSIjZmZjMTA3Ii8+PHBhdGggZD0iTTI1NiA5NnY3ME0yNTYgMzQ2djswIiBzdHJva2U9IiNmZmMxMDciIHN0cm9rZS13aWR0aD0iMjAiLz48cGF0aCBkPSJNOTYgMjU2aDcwTTM0NiAyNTZoNzAiIHN0cm9rZT0iI2ZmYzEwNyIgc3Ryb2tlLXdpZHRoPSIyMCIvPjwvc3ZnPg==",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxOTIgMTkyIj48cmVjdCB3aWR0aD0iMTkyIiBoZWlnaHQ9IjE5MiIgZmlsbD0iIzBhMGUxNCIvPjxjaXJjbGUgY3g9Ijk2IiBjeT0iOTYiIHI9IjYwIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmMxMDciIHN0cm9rZS13aWR0aD0iOCIvPjxjaXJjbGUgY3g9Ijk2IiBjeT0iOTYiIHI9IjE4IiBmaWxsPSIjZmZjMTA3Ii8+PC9zdmc+",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Новый расчёт",
+      "short_name": "Расчёт",
+      "url": "./index.html#calc"
+    },
+    {
+      "name": "Дозиметр ИД-02",
+      "short_name": "ИД-02",
+      "url": "./index.html#dos"
+    }
+  ]
+}
